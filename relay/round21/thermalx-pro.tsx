@@ -209,7 +209,7 @@ function ThermalXProPage() {
                     loading="lazy"
                   />
                   {handle.exclusive ? (
-                    <span className="absolute top-3 right-3 rounded-full bg-copper px-3 py-1 text-[10px] font-semibold tracking-wide text-ivory uppercase shadow">
+                    <span className="absolute top-3 right-3 rounded-full bg-copper px-2.5 py-1 text-xs font-semibold tracking-wide text-ivory uppercase shadow">
                       Exclusive to ThermalX Pro
                     </span>
                   ) : null}
