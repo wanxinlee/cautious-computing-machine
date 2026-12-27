@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 
 import { SiteNav } from "@/components/site/nav";
 import { SiteFooter } from "@/components/site/footer";
-import { Reveal } from "@/components/site/cta-buttons";
+import { BookRitualButton, Reveal } from "@/components/site/cta-buttons";
 import { FaqAccordion } from "@/components/site/faq-accordion";
 import { CreditsIcon, BirthdayIcon, ValidityIcon } from "@/components/site/membership-icons";
 import { LOCATIONS } from "@/lib/locations-data";
@@ -228,14 +228,10 @@ function MembershipPage() {
               {MEMBERSHIP_FINAL_CTA.description}
             </p>
             <div className="mt-6 flex justify-center">
-              <a
+              <BookRitualButton
                 href={whatsAppEnquiryLink()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-copper to-bronze px-7 py-3 text-sm font-semibold tracking-wide text-ivory shadow-[0_10px_28px_-14px_rgba(91,57,43,0.6)] transition-shadow duration-300 hover:shadow-[0_16px_34px_-12px_rgba(91,57,43,0.7)]"
-              >
-                {MEMBERSHIP_FINAL_CTA.ctaLabel}
-              </a>
+                label={MEMBERSHIP_FINAL_CTA.ctaLabel}
+              />
             </div>
             <p className="mt-4 text-sm text-taupe italic">{MEMBERSHIP_FINAL_CTA.statement}</p>
           </Reveal>
