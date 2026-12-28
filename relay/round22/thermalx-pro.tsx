@@ -14,7 +14,6 @@ import {
   THERMALX_PRO_BENEFITS,
   THERMALX_PRO_HANDLES_INTRO,
   THERMALX_PRO_HANDLES,
-  THERMALX_PRO_COMPARISON_INTRO,
   THERMALX_PRO_COMPARISON_ROWS,
   THERMALX_PRO_LEFT_PANEL,
   THERMALX_PRO_RIGHT_PANEL,
@@ -225,16 +224,7 @@ function ThermalXProPage() {
       {/* 6. ThermalX vs ThermalX Pro */}
       <section className="bg-cream py-20 md:py-28">
         <div className="mx-auto max-w-5xl px-5 md:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-semibold tracking-[0.18em] text-copper uppercase">
-              {THERMALX_PRO_COMPARISON_INTRO.eyebrow}
-            </p>
-            <h2 className="mt-3 font-display text-3xl text-cocoa md:text-4xl">
-              {THERMALX_PRO_COMPARISON_INTRO.title}
-            </h2>
-          </Reveal>
-
-          <div className="mt-12">
+          <div>
             <BodyTreatmentComparison
               leftLabel="ThermalX"
               rightLabel="ThermalX Pro"
